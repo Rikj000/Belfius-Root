@@ -64,13 +64,13 @@ To downgrade, simply:
 4. Click check and the download should start.
 
 ## LSPosed Archived
-LSPosed indeed sadly has been archived.   
-However XPosed has continued on living in the past through new forks,   
-and I believe it will continue to do so.
+LSPosed indeed sadly has stopped development.   
+However, XPosed has continued on living in the past through new forks,   
+and currently does so as well.
+
+The current active fork is [JingMatrix/Vector](https://github.com/JingMatrix/Vector),   
+as pointed out by @ArneAmeye on [on XDA](https://xdaforums.com/t/release-v1-0-1-belfius-root.4680025/#post-89782267).
 
 I've opened an issue on another of my Android projects,   
-which helps keep track of the status of upcoming successor forks:   
+to help keep track of the status of previous and upcoming successor forks:   
 https://github.com/Rikj000/Android-Auto-XLauncher-Unlocked/issues/6
-
-Android 15 users require these since official LSPosed only supports up to Android 14.   
-`@arnii5` reported good results [on XDA](https://xdaforums.com/t/release-v1-0-1-belfius-root.4680025/#post-89782267) with [JingMatrix/Vector](https://github.com/JingMatrix/Vector) on Android 15.
